@@ -1,0 +1,156 @@
+:root {
+  /* Brand & Surface Palette */
+  --color-bg: #ffffff;
+  --color-surface: #f7f9fc;
+  --color-surface-elevated: #ffffff;
+  --color-tint: #eaf0fa;
+  --color-primary: #0b1f44;
+  --color-primary-mid: #14336b;
+  --color-accent: #1e4fa3;
+  --color-accent-hover: #163d82;
+  --color-warm: #f5b700;
+  --color-warm-text: #0b1f44;
+
+  /* Text & Borders */
+  --color-text: #0b1f44;
+  --color-text-muted: #3d4f6b;
+  --color-border: #cbd5e1;
+  --color-border-strong: #64748b;
+
+  /* Status */
+  --color-success: #0f766e;
+  --color-success-bg: #ccfbf1;
+  --color-warning: #92400e;
+  --color-warning-bg: #fef3c7;
+  --color-danger: #b91c1c;
+  --color-danger-bg: #fee2e2;
+
+  /* Typography */
+  --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --letter-spacing: 0em;
+  --word-spacing: 0em;
+  --line-height: 1.6;
+
+  /* Layout & Shape */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-sm: 0 2px 6px rgba(11, 31, 68, 0.06);
+  --shadow-md: 0 8px 24px rgba(11, 31, 68, 0.09);
+  --shadow-lg: 0 16px 40px rgba(11, 31, 68, 0.14);
+
+  /* Focus & Interaction */
+  --focus-color: #f5b700;
+  --focus-outline: 3px solid var(--focus-color);
+  --focus-offset: 2px;
+  --target-min: 44px;
+  --section-gap: 3rem;
+  --card-pad: 1.5rem;
+  --transition-fast: 150ms ease;
+}
+
+/* Text size levels */
+html[data-text-size='100'] {
+  font-size: 16px;
+}
+html[data-text-size='125'] {
+  font-size: 20px;
+}
+html[data-text-size='150'] {
+  font-size: 24px;
+}
+html[data-text-size='200'] {
+  font-size: 32px;
+}
+
+/* High Contrast Theme (Black / White / Yellow) */
+html[data-contrast='high'] {
+  --color-bg: #000000;
+  --color-surface: #0a0a0a;
+  --color-surface-elevated: #121212;
+  --color-tint: #1a1a00;
+  --color-primary: #ffd600;
+  --color-primary-mid: #ffe44d;
+  --color-accent: #ffd600;
+  --color-accent-hover: #ffea70;
+  --color-warm: #ffd600;
+  --color-warm-text: #000000;
+  --color-text: #ffffff;
+  --color-text-muted: #e5e5e5;
+  --color-border: #ffffff;
+  --color-border-strong: #ffd600;
+  --color-success: #4ade80;
+  --color-success-bg: #052e16;
+  --color-warning: #ffd600;
+  --color-warning-bg: #332900;
+  --color-danger: #ff6b6b;
+  --color-danger-bg: #3b0a0a;
+  --focus-color: #ffd600;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+}
+
+/* Dark Navy Theme */
+html[data-contrast='dark-navy'] {
+  --color-bg: #07142b;
+  --color-surface: #0d2144;
+  --color-surface-elevated: #132c58;
+  --color-tint: #1a3a70;
+  --color-primary: #f5b700;
+  --color-primary-mid: #93c5fd;
+  --color-accent: #60a5fa;
+  --color-accent-hover: #93c5fd;
+  --color-warm: #f5b700;
+  --color-warm-text: #07142b;
+  --color-text: #f8fafc;
+  --color-text-muted: #cbd5e1;
+  --color-border: #2a4a80;
+  --color-border-strong: #60a5fa;
+  --color-success: #34d399;
+  --color-success-bg: #064e3b;
+  --color-warning: #fbbf24;
+  --color-warning-bg: #451a03;
+  --color-danger: #f87171;
+  --color-danger-bg: #450a0a;
+  --focus-color: #f5b700;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Dyslexia-friendly typography */
+html[data-dyslexia='true'] {
+  --font-sans: Verdana, Tahoma, sans-serif;
+  --letter-spacing: 0.04em;
+  --word-spacing: 0.12em;
+  --line-height: 1.75;
+}
+
+/* Strong focus rings */
+html[data-strong-focus='true'] {
+  --focus-outline: 4px solid var(--focus-color);
+  --focus-offset: 3px;
+}
+
+/* Large click targets (Mobility profile) */
+html[data-large-targets='true'] {
+  --target-min: 48px;
+}
+
+/* Generous spacing (Learning profile) */
+html[data-generous-spacing='true'] {
+  --section-gap: 4rem;
+  --card-pad: 2rem;
+  --line-height: 1.8;
+}
+
+/* Reduce motion */
+html[data-reduce-motion='true'] *,
+html[data-reduce-motion='true'] *::before,
+html[data-reduce-motion='true'] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
